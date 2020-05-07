@@ -27,7 +27,7 @@
 <details markdown="1">
 <summary>팀선택 화면 요청</summary>
 
-- GET ~/api/baseball/main
+- GET http://15.164.34.6/api/mock/teams
 
 ```
 {
@@ -68,7 +68,7 @@
 <summary>pitch 요청</summary>
 
 
-- GET ~/api/baseball/pitch
+- GET http://15.164.34.6/api/mock/pitch
 
 ```
 {
@@ -174,7 +174,7 @@
 <details markdown="1">
 <summary>players 요청</summary>
 
-- GET ~/api/baseball/players
+- GET http://15.164.34.6/api/mock/players
 
 ```
 {
