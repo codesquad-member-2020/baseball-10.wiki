@@ -73,7 +73,7 @@
 ```
 {
    "status":"200",
-   "data":[
+   "teams":[
       {
          "teamName":"삼성",
          "totalScore":"3",
@@ -111,55 +111,49 @@
                ]
             }
          ]
+      }
+   ],
+   "ballCount":{
+      "strike":2,
+      "ball":3,
+      "out":1
+   },
+   "plates":{
+      "baseFirst":"1",
+      "baseSecond":"0",
+      "baseThird":"1"
+   },
+   "displays":[
+      {
+         "team1":"삼성",
+         "where":"AWAY",
+         "totalScore":"13",
+         "inningScore":[
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9"
+         ]
       },
       {
-         "ballCount":{
-            "strike":2,
-            "ball":3,
-            "out":1
-         }
-      },
-      {
-         "plates":{
-            "baseFirst":"1",
-            "baseSecond":"0",
-            "baseThird":"1"
-         }
-      },
-      {
-         "display":[
-            {
-               "team1":"삼성",
-               "where":"AWAY",
-               "totalScore" : "13",
-               "inningScore":[
-                  "1",
-                  "2",
-                  "3",
-                  "4",
-                  "5",
-                  "6",
-                  "7",
-                  "8",
-                  "9"
-               ]
-            },
-            {
-               "team1":"한화",
-               "where":"HOME",
-               "totalScore" : "13",
-               "inningScore":[
-                  "1",
-                  "2",
-                  "3",
-                  "4",
-                  "5",
-                  "6",
-                  "7",
-                  "8",
-                  "9"
-               ]
-            }
+         "team1":"한화",
+         "where":"HOME",
+         "totalScore":"13",
+         "inningScore":[
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9"
          ]
       }
    ]
