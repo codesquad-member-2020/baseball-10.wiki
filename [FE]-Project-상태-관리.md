@@ -4,8 +4,6 @@
 
 - Props Drilling 패턴을 피할 수 있다.
 - Depth가 깊은 Component 에서도 상위의 상태를 쉽게 이용할 수 있다. (위와 같은 말 ...)
-- 상태 관리에 있어서 Component 구조의 깊이가 깊어져도 부담없이 사용 가능하다.
-- 관리할 State가 방대하지 않다면 무거운 라이브러리인 Redux를 이용하지 않아도 된다.
 
 ### useContext 프로젝트 적용 방식
 
