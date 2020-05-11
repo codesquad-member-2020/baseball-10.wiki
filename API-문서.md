@@ -18,11 +18,12 @@
 |"3"|안타|
 |"4"|아웃|
 |display|전광판|
-|where|홈 or 어웨이|
+|role, where|홈 or 어웨이|
+|when|초(top) or 말(bottom)|
 
 </details>
 
-## 팀 선택 화면 요청
+## 변경된 api
 
 <details markdown="1">
 <summary>팀선택 화면 요청</summary>
@@ -62,17 +63,62 @@
 
 </details>
 
-## Pitch 시 요청
 
 <details markdown="1">
-<summary>pitch 요청</summary>
+<summary> 사용자 팀 선택</summary>
 
+## 사용자 팀 선택 시 
 
-- GET http://15.164.34.6/api/mock/pitch
+- 요청 : Post ~/{teamId}
+- 응답 : 
+
+- Home
+```
+{
+   "status":"200",
+   "team":{
+      "id":1,
+      "name":"삼성",
+      "logo":"www.naver.com",
+      "userEmail":"www.naver.com",
+      "selected":"true",
+      "role" : "HOME"
+   }
+}
+```
+
+- Away
+```
+{
+   "status":"200",
+   "team":{
+      "id":1,
+      "name":"한화",
+      "logo":"www.naver.com",
+      "userEmail":"www.naver.com",
+      "selected":"true",
+      "role" : "AWAY"
+   }
+}
+```
+
+</details>
+
+<details markdown="1">
+<summary> 처음 게임 화면 요청 시 </summary>
+
+## 처음 게임 화면 요청 시 
+
+- 요청 : GET ~/{innning}/{when}/first
+- 응답 : 
 
 ```
 {
    "status":"200",
+   "matchInfo":{
+      "currentInning":0,
+      "when":"top"
+   },
    "teams":[
       {
          "teamName":"삼성",
@@ -162,8 +208,107 @@
 
 </details>
 
+<details markdown="1">
+<summary> 이후 게임 화면 요청 시 </summary>
 
-## 선수 목록 요청
+- 요청 : POST ~/{innning}/{when}
+- 응답 : 
+
+```
+{
+   "status":"200",
+   "matchInfo":{
+      "currentInning":2,
+      "when":"top"
+   },
+   "teams":[
+      {
+         "teamName":"삼성",
+         "totalScore":"3",
+         "where":"HOME",
+         "pitcher":{
+            "name":"최동원",
+            "count":"34"
+         }
+      },
+      {
+         "teamName":"LG",
+         "totalScore":"4",
+         "where":"AWAY",
+         "batter":[
+            {
+               "name":"트라웃",
+               "plateAppearance":"1",
+               "hit":"2",
+               "order":"3",
+               "history":[
+                  "1",
+                  "1",
+                  "3"
+               ]
+            },
+            {
+               "name":"이대호",
+               "plateAppearance":"1",
+               "hit":"2",
+               "order":"4",
+               "history":[
+                  "1",
+                  "2",
+                  "3"
+               ]
+            }
+         ]
+      }
+   ],
+   "ballCount":{
+      "strike":2,
+      "ball":3,
+      "out":1
+   },
+   "plates":{
+      "baseFirst":"1",
+      "baseSecond":"0",
+      "baseThird":"1"
+   },
+   "displays":[
+      {
+         "team1":"삼성",
+         "where":"AWAY",
+         "totalScore":"13",
+         "inningScore":[
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9"
+         ]
+      },
+      {
+         "team1":"한화",
+         "where":"HOME",
+         "totalScore":"13",
+         "inningScore":[
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9"
+         ]
+      }
+   ]
+}
+```
+
+</details>
 
 <details markdown="1">
 <summary>players 요청</summary>
