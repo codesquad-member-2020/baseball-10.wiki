@@ -69,7 +69,7 @@
 
 ## 사용자 팀 선택 시 
 
-- 요청 : Post ~/{teamId}
+- 요청 : Post http://15.164.34.6/api/mock/{teamId}
 - 응답 : 
 
 - Home
@@ -109,7 +109,7 @@
 
 ## 처음 게임 화면 요청 시 
 
-- 요청 : GET ~/{innning}/{when}/first
+- 요청 : GET http://15.164.34.6/api/mock/first 
 - 응답 : 
 
 ```
@@ -122,16 +122,16 @@
    "teams":[
       {
          "teamName":"삼성",
-         "totalScore":"3",
+         "totalScore":"0",
          "where":"HOME",
          "pitcher":{
             "name":"최동원",
-            "count":"34"
+            "count":"0"
          }
       },
       {
          "teamName":"LG",
-         "totalScore":"4",
+         "totalScore":"0",
          "where":"AWAY",
          "batter":[
             {
@@ -160,9 +160,9 @@
       }
    ],
    "ballCount":{
-      "strike":2,
-      "ball":3,
-      "out":1
+      "strike":0,
+      "ball":0,
+      "out":0
    },
    "plates":{
       "baseFirst":"1",
@@ -173,12 +173,12 @@
       {
          "team1":"삼성",
          "where":"AWAY",
-         "totalScore":"13",
+         "totalScore":"0",
          "inningScore":[
-            "1",
-            "2",
-            "3",
-            "4",
+            "0",
+            "0",
+            "0",
+            "0",
             "5",
             "6",
             "7",
@@ -189,7 +189,7 @@
       {
          "team1":"한화",
          "where":"HOME",
-         "totalScore":"13",
+         "totalScore":"0",
          "inningScore":[
             "1",
             "2",
@@ -211,7 +211,7 @@
 <details markdown="1">
 <summary> 이후 게임 화면 요청 시 </summary>
 
-- 요청 : POST ~/{innning}/{when}
+- 요청 : POST http://15.164.34.6/api/mock/{innning}/{when}
 - 응답 : 
 
 ```
@@ -273,7 +273,7 @@
    },
    "displays":[
       {
-         "team1":"삼성",
+         "teamName":"삼성",
          "where":"AWAY",
          "totalScore":"13",
          "inningScore":[
@@ -289,7 +289,7 @@
          ]
       },
       {
-         "team1":"한화",
+         "teamName":"한화",
          "where":"HOME",
          "totalScore":"13",
          "inningScore":[
@@ -320,7 +320,7 @@
    "status":"200",
    "data":[
       {
-         "team1":"삼성",
+         "teamName":"삼성",
          "totalAppearance":"4",
          "totalHit":"5",
          "totalOut":"3",
@@ -342,7 +342,7 @@
          ]
       },
       {
-         "team1":"LG",
+         "teamName":"LG",
          "totalAppearance":"4",
          "totalHit":"5",
          "totalOut":"3",
