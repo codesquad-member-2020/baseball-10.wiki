@@ -124,7 +124,7 @@
    "defenseTeam":{
       "teamName":"삼성",
       "totalScore":"0",
-      "where":"HOME",
+      "location":"HOME",
       "pitcher":{
          "name":"최동원",
          "count":"0"
@@ -133,7 +133,7 @@
    "attackTeam":{
       "teamName":"LG",
       "totalScore":"0",
-      "where":"AWAY",
+      "location":"AWAY",
       "batter":[
          {
             "name":"트라웃",
@@ -225,7 +225,7 @@
    "defenseTeam":{
       "teamName":"삼성",
       "totalScore":"0",
-      "where":"HOME",
+      "location":"HOME",
       "pitcher":{
          "name":"최동원",
          "count":"0"
@@ -234,7 +234,7 @@
    "attackTeam":{
       "teamName":"LG",
       "totalScore":"0",
-      "where":"AWAY",
+      "location":"AWAY",
       "batter":[
          {
             "name":"트라웃",
@@ -273,7 +273,7 @@
    "displays":[
       {
          "team1":"삼성",
-         "where":"AWAY",
+         "location":"AWAY",
          "totalScore":"0",
          "inningScore":[
             "0",
@@ -289,7 +289,7 @@
       },
       {
          "team1":"한화",
-         "where":"HOME",
+         "location":"HOME",
          "totalScore":"0",
          "inningScore":[
             "1",
