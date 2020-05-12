@@ -33,32 +33,89 @@
 
 ```
 {
-   "status":200,
-   "data":[
-      {
-         "id":1,
-         "name":"삼성",
-         "image":"http://naver.com"
-      },
-      {
-         "id":2,
-         "name":"LG",
-         "image":"http://naver.com"
-      },
-      {
-         "id":3,
-         "name":"두산",
-         "image":"http://naver.com"
-      },
-      
-      중략 ... 
-      
-      {
-         "id":10,
-         "name":"KT",
-         "image":"http://naver.com"
-      }
-   ]
+    "status": "200",
+    "data": [
+        {
+            "id": 1,
+            "name": "삼성",
+            "logoUrl": "http://naver.com",
+            "userEmail": null,
+            "selected": null,
+            "location": null
+        },
+        {
+            "id": 1,
+            "name": "삼성",
+            "logoUrl": "http://naver.com",
+            "userEmail": null,
+            "selected": null,
+            "location": null
+        },
+        {
+            "id": 1,
+            "name": "삼성",
+            "logoUrl": "http://naver.com",
+            "userEmail": null,
+            "selected": null,
+            "location": null
+        },
+        {
+            "id": 1,
+            "name": "삼성",
+            "logoUrl": "http://naver.com",
+            "userEmail": null,
+            "selected": null,
+            "location": null
+        },
+        {
+            "id": 1,
+            "name": "삼성",
+            "logoUrl": "http://naver.com",
+            "userEmail": null,
+            "selected": null,
+            "location": null
+        },
+        {
+            "id": 1,
+            "name": "삼성",
+            "logoUrl": "http://naver.com",
+            "userEmail": null,
+            "selected": null,
+            "location": null
+        },
+        {
+            "id": 1,
+            "name": "삼성",
+            "logoUrl": "http://naver.com",
+            "userEmail": null,
+            "selected": null,
+            "location": null
+        },
+        {
+            "id": 1,
+            "name": "삼성",
+            "logoUrl": "http://naver.com",
+            "userEmail": null,
+            "selected": null,
+            "location": null
+        },
+        {
+            "id": 1,
+            "name": "삼성",
+            "logoUrl": "http://naver.com",
+            "userEmail": null,
+            "selected": null,
+            "location": null
+        },
+        {
+            "id": 1,
+            "name": "삼성",
+            "logoUrl": "http://naver.com",
+            "userEmail": null,
+            "selected": null,
+            "location": null
+        }
+    ]
 }
 ```
 
@@ -77,30 +134,30 @@
 - Home
 ```
 {
-   "status":"200",
-   "team":{
-      "id":1,
-      "name":"삼성",
-      "logo":"www.naver.com",
-      "userEmail":"www.naver.com",
-      "selected":"true",
-      "role" : "HOME"
-   }
+    "status": "200",
+    "team": {
+        "id": 1,
+        "name": "삼성",
+        "logoUrl": "www.naver.com",
+        "userEmail": "guswns1659@gmail.com",
+        "selected": "true",
+        "location": "HOME"
+    }
 }
 ```
 
 - Away
 ```
 {
-   "status":"200",
-   "team":{
-      "id":1,
-      "name":"한화",
-      "logo":"www.naver.com",
-      "userEmail":"www.naver.com",
-      "selected":"true",
-      "role" : "AWAY"
-   }
+    "status": "200",
+    "team": {
+        "id": 1,
+        "name": "한화",
+        "logoUrl": "www.nate.com",
+        "userEmail": "guswns1659@gmail.com",
+        "selected": "true",
+        "location": "AWAY"
+    }
 }
 ```
 
@@ -119,7 +176,7 @@
     "status": "200",
     "userWhere": "HOME",
     "matchInfo": {
-        "currentInning": "0",
+        "currentInning": "1",
         "when": "TOP"
     },
     "defense": "true",
@@ -247,8 +304,8 @@
     },
     "plates": {
         "baseFirst": "1",
-        "baseSecond": "0",
-        "baseThird": "1"
+        "baseSecond": "2",
+        "baseThird": "3"
     },
     "display": [
         {
