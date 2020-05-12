@@ -66,11 +66,12 @@
 
 
 <details markdown="1">
-<summary> 사용자 팀 선택</summary>
+<summary>사용자 팀 선택</summary>
 
-## 사용자 팀 선택 시 
+## 사용자 팀 선택 시
 
-- 요청 : Post http://15.164.34.6/api/mock/{teamId}
+- 요청 : GET http://15.164.34.6/api/mock/{teamId}
+    - ex) GET http://15.164.34.6/api/mock/1
 - 응답 : 
 
 - Home
@@ -106,7 +107,7 @@
 </details>
 
 <details markdown="1">
-<summary> 처음 게임 화면 요청 시 </summary>
+<summary>처음 게임 화면 요청 시 </summary>
 
 ## 처음 게임 화면 요청 시 
 
@@ -115,197 +116,357 @@
 
 ```
 {
-   "status":"200",
-   "userWhere" : "HOME",
-   "matchInfo":{
-      "currentInning":0,
-      "when":"top"
-   },
-   "defense":"true",
-   "defenseTeam":{
-      "teamName":"삼성",
-      "totalScore":"0",
-      "location":"HOME",
-      "pitcher":{
-         "name":"최동원",
-         "count":"0"
-      }
-   },
-   "attackTeam":{
-      "teamName":"LG",
-      "totalScore":"0",
-      "location":"AWAY",
-      "batter":[
-         {
-            "name":"트라웃",
-            "plateAppearance":"1",
-            "hit":"2",
-            "order":"3",
-            "history":[
-               "1",
-               "1",
-               "3"
+    "status": "200",
+    "userWhere": "HOME",
+    "matchInfo": {
+        "currentInning": "0",
+        "when": "TOP"
+    },
+    "defense": "true",
+    "defenseTeam": {
+        "teamName": "삼성",
+        "totalScore": "0",
+        "location": "HOME",
+        "pitcher": {
+            "name": "최동원",
+            "count": "0"
+        },
+        "batter": null
+    },
+    "attackTeam": {
+        "teamName": "LG",
+        "totalScore": "0",
+        "location": "AWAY",
+        "pitcher": null,
+        "batter": [
+            {
+                "name": "트라웃",
+                "plateAppearance": "0",
+                "hit": "0",
+                "order": "1",
+                "history": [
+                    "0",
+                    "0",
+                    "0"
+                ]
+            },
+            {
+                "name": "트라웃",
+                "plateAppearance": "0",
+                "hit": "0",
+                "order": "2",
+                "history": [
+                    "0",
+                    "0",
+                    "0"
+                ]
+            },
+            {
+                "name": "트라웃",
+                "plateAppearance": "0",
+                "hit": "0",
+                "order": "3",
+                "history": [
+                    "0",
+                    "0",
+                    "0"
+                ]
+            },
+            {
+                "name": "트라웃",
+                "plateAppearance": "0",
+                "hit": "0",
+                "order": "4",
+                "history": [
+                    "0",
+                    "0",
+                    "0"
+                ]
+            },
+            {
+                "name": "트라웃",
+                "plateAppearance": "0",
+                "hit": "0",
+                "order": "5",
+                "history": [
+                    "0",
+                    "0",
+                    "0"
+                ]
+            },
+            {
+                "name": "트라웃",
+                "plateAppearance": "0",
+                "hit": "0",
+                "order": "6",
+                "history": [
+                    "0",
+                    "0",
+                    "0"
+                ]
+            },
+            {
+                "name": "트라웃",
+                "plateAppearance": "0",
+                "hit": "0",
+                "order": "7",
+                "history": [
+                    "0",
+                    "0",
+                    "0"
+                ]
+            },
+            {
+                "name": "트라웃",
+                "plateAppearance": "0",
+                "hit": "0",
+                "order": "8",
+                "history": [
+                    "0",
+                    "0",
+                    "0"
+                ]
+            },
+            {
+                "name": "트라웃",
+                "plateAppearance": "0",
+                "hit": "0",
+                "order": "9",
+                "history": [
+                    "0",
+                    "0",
+                    "0"
+                ]
+            }
+        ]
+    },
+    "ballCount": {
+        "strike": "0",
+        "ball": "0",
+        "out": "0"
+    },
+    "plates": {
+        "baseFirst": "1",
+        "baseSecond": "0",
+        "baseThird": "1"
+    },
+    "display": [
+        {
+            "teamName": "삼성",
+            "location": "AWAY",
+            "totalScore": "0",
+            "inningScore": [
+                "0",
+                "0",
+                "0",
+                "0",
+                "0",
+                "0",
+                "0",
+                "0",
+                "0"
             ]
-         },
-         {
-            "name":"이대호",
-            "plateAppearance":"1",
-            "hit":"2",
-            "order":"4",
-            "history":[
-               "1",
-               "2",
-               "3"
+        },
+        {
+            "teamName": "한화",
+            "location": "HOME",
+            "totalScore": "0",
+            "inningScore": [
+                "0",
+                "0",
+                "0",
+                "0",
+                "0",
+                "0",
+                "0",
+                "0",
+                "0"
             ]
-         }
-      ]
-   },
-   "ballCount":{
-      "strike":0,
-      "ball":0,
-      "out":0
-   },
-   "plates":{
-      "baseFirst":"1",
-      "baseSecond":"0",
-      "baseThird":"1"
-   },
-   "displays":[
-      {
-         "team1":"삼성",
-         "location":"AWAY",
-         "totalScore":"0",
-         "inningScore":[
-            "0",
-            "0",
-            "0",
-            "0",
-            "5",
-            "6",
-            "7",
-            "8",
-            "9"
-         ]
-      },
-      {
-         "team1":"한화",
-         "location":"HOME",
-         "totalScore":"0",
-         "inningScore":[
-            "1",
-            "2",
-            "3",
-            "4",
-            "5",
-            "6",
-            "7",
-            "8",
-            "9"
-         ]
-      }
-   ]
+        }
+    ]
 }
 ```
 
 </details>
 
 <details markdown="1">
-<summary> 이후 게임 화면 요청 시 </summary>
+<summary>이후 게임 화면 요청 시 </summary>
 
-- 요청 : POST http://15.164.34.6/api/mock/{innning}/{when}
+- 요청 : GET http://15.164.34.6/api/mock/{innning}/{when}
+    - ex) GET http://15.164.34.6/api/mock/2/TOP
+    - ex) GET http://15.164.34.6/api/mock/2/BOTTOM
 - 응답 : 
 
 ```
 {
-   "status":"200",
-   "userWhere" : "HOME",
-   "matchInfo":{
-      "currentInning":0,
-      "when":"top"
-   },
-   "defense":"true",
-   "defenseTeam":{
-      "teamName":"삼성",
-      "totalScore":"0",
-      "location":"HOME",
-      "pitcher":{
-         "name":"최동원",
-         "count":"0"
-      }
-   },
-   "attackTeam":{
-      "teamName":"LG",
-      "totalScore":"0",
-      "location":"AWAY",
-      "batter":[
-         {
-            "name":"트라웃",
-            "plateAppearance":"1",
-            "hit":"2",
-            "order":"3",
-            "history":[
-               "1",
-               "1",
-               "3"
+    "status": "200",
+    "userWhere": "HOME",
+    "matchInfo": {
+        "currentInning": "2",
+        "when": "TOP"
+    },
+    "defense": "true",
+    "defenseTeam": {
+        "teamName": "삼성",
+        "totalScore": "5",
+        "location": "HOME",
+        "pitcher": {
+            "name": "최동원",
+            "count": "45"
+        },
+        "batter": null
+    },
+    "attackTeam": {
+        "teamName": "LG",
+        "totalScore": "5",
+        "location": "AWAY",
+        "pitcher": null,
+        "batter": [
+            {
+                "name": "트라웃",
+                "plateAppearance": "1",
+                "hit": "1",
+                "order": "1",
+                "history": [
+                    "1",
+                    "2",
+                    "1"
+                ]
+            },
+            {
+                "name": "트라웃",
+                "plateAppearance": "1",
+                "hit": "1",
+                "order": "2",
+                "history": [
+                    "1",
+                    "2",
+                    "1"
+                ]
+            },
+            {
+                "name": "트라웃",
+                "plateAppearance": "1",
+                "hit": "1",
+                "order": "3",
+                "history": [
+                    "1",
+                    "2",
+                    "1"
+                ]
+            },
+            {
+                "name": "트라웃",
+                "plateAppearance": "1",
+                "hit": "1",
+                "order": "4",
+                "history": [
+                    "1",
+                    "2",
+                    "1"
+                ]
+            },
+            {
+                "name": "트라웃",
+                "plateAppearance": "1",
+                "hit": "1",
+                "order": "5",
+                "history": [
+                    "1",
+                    "2",
+                    "1"
+                ]
+            },
+            {
+                "name": "트라웃",
+                "plateAppearance": "1",
+                "hit": "1",
+                "order": "6",
+                "history": [
+                    "1",
+                    "2",
+                    "1"
+                ]
+            },
+            {
+                "name": "트라웃",
+                "plateAppearance": "1",
+                "hit": "1",
+                "order": "7",
+                "history": [
+                    "1",
+                    "2",
+                    "1"
+                ]
+            },
+            {
+                "name": "트라웃",
+                "plateAppearance": "1",
+                "hit": "1",
+                "order": "8",
+                "history": [
+                    "1",
+                    "2",
+                    "1"
+                ]
+            },
+            {
+                "name": "트라웃",
+                "plateAppearance": "1",
+                "hit": "1",
+                "order": "9",
+                "history": [
+                    "1",
+                    "2",
+                    "1"
+                ]
+            }
+        ]
+    },
+    "ballCount": {
+        "strike": "1",
+        "ball": "2",
+        "out": "1"
+    },
+    "plates": {
+        "baseFirst": "1",
+        "baseSecond": "0",
+        "baseThird": "1"
+    },
+    "display": [
+        {
+            "teamName": "삼성",
+            "location": "AWAY",
+            "totalScore": "5",
+            "inningScore": [
+                "1",
+                "2",
+                "2",
+                "0",
+                "0",
+                "0",
+                "0",
+                "0",
+                "0"
             ]
-         },
-         {
-            "name":"이대호",
-            "plateAppearance":"1",
-            "hit":"2",
-            "order":"4",
-            "history":[
-               "1",
-               "2",
-               "3"
+        },
+        {
+            "teamName": "한화",
+            "location": "HOME",
+            "totalScore": "5",
+            "inningScore": [
+                "2",
+                "2",
+                "1",
+                "0",
+                "0",
+                "0",
+                "0",
+                "0",
+                "0"
             ]
-         }
-      ]
-   },
-   "ballCount":{
-      "strike":0,
-      "ball":0,
-      "out":0
-   },
-   "plates":{
-      "baseFirst":"1",
-      "baseSecond":"0",
-      "baseThird":"1"
-   },
-   "displays":[
-      {
-         "team1":"삼성",
-         "location":"AWAY",
-         "totalScore":"0",
-         "inningScore":[
-            "0",
-            "0",
-            "0",
-            "0",
-            "5",
-            "6",
-            "7",
-            "8",
-            "9"
-         ]
-      },
-      {
-         "team1":"한화",
-         "location":"HOME",
-         "totalScore":"0",
-         "inningScore":[
-            "1",
-            "2",
-            "3",
-            "4",
-            "5",
-            "6",
-            "7",
-            "8",
-            "9"
-         ]
-      }
-   ]
+        }
+    ]
 }
 ```
 
@@ -314,7 +475,8 @@
 <details markdown="1">
 <summary>players 요청</summary>
 
-- GET http://15.164.34.6/api/mock/players
+- 요청 : GET http://15.164.34.6/api/mock/players
+- 응답 : 
 
 ```
 {
