@@ -70,7 +70,11 @@
 
 ## 사용자 팀 선택 시 
 
-- 요청 : Post http://15.164.34.6/api/mock/{teamId}
+- 요청 : Post http://15.164.34.6/api/mock/choice
+- 요청 바디 
+```
+{"teamId" : 1}
+```
 - 응답 : 
 
 - Home
