@@ -20,7 +20,7 @@
 |display|전광판|
 |role, where, location|홈 or 어웨이|
 |when|초(top) or 말(bottom)|
-|defense|현재 사용자의 팀이 수비인지 아닌지|
+|defense|팀이 수비인지 아닌지|
 
 </details>
 
@@ -70,11 +70,7 @@
 
 ## 사용자 팀 선택 시 
 
-- 요청 : Post http://15.164.34.6/api/mock/choice
-- 요청 바디 
-```
-{"teamId" : 1}
-```
+- 요청 : Post http://15.164.34.6/api/mock/{teamId}
 - 응답 : 
 
 - Home
@@ -125,46 +121,44 @@
       "when":"top"
    },
    "defense":"true",
-   "teams":[
-      {
-         "teamName":"삼성",
-         "totalScore":"0",
-         "where":"HOME",
-         "pitcher":{
-            "name":"최동원",
-            "count":"0"
-         }
-      },
-      {
-         "teamName":"LG",
-         "totalScore":"0",
-         "where":"AWAY",
-         "batter":[
-            {
-               "name":"트라웃",
-               "plateAppearance":"1",
-               "hit":"2",
-               "order":"3",
-               "history":[
-                  "1",
-                  "1",
-                  "3"
-               ]
-            },
-            {
-               "name":"이대호",
-               "plateAppearance":"1",
-               "hit":"2",
-               "order":"4",
-               "history":[
-                  "1",
-                  "2",
-                  "3"
-               ]
-            }
-         ]
+   "defenseTeam":{
+      "teamName":"삼성",
+      "totalScore":"0",
+      "where":"HOME",
+      "pitcher":{
+         "name":"최동원",
+         "count":"0"
       }
-   ],
+   },
+   "attackTeam":{
+      "teamName":"LG",
+      "totalScore":"0",
+      "where":"AWAY",
+      "batter":[
+         {
+            "name":"트라웃",
+            "plateAppearance":"1",
+            "hit":"2",
+            "order":"3",
+            "history":[
+               "1",
+               "1",
+               "3"
+            ]
+         },
+         {
+            "name":"이대호",
+            "plateAppearance":"1",
+            "hit":"2",
+            "order":"4",
+            "history":[
+               "1",
+               "2",
+               "3"
+            ]
+         }
+      ]
+   },
    "ballCount":{
       "strike":0,
       "ball":0,
@@ -224,54 +218,52 @@
 {
    "status":"200",
    "matchInfo":{
-      "currentInning":2,
+      "currentInning":0,
       "when":"top"
    },
-   "defense":"false",
-   "teams":[
-      {
-         "teamName":"삼성",
-         "totalScore":"3",
-         "where":"HOME",
-         "pitcher":{
-            "name":"최동원",
-            "count":"34"
-         }
-      },
-      {
-         "teamName":"LG",
-         "totalScore":"4",
-         "where":"AWAY",
-         "batter":[
-            {
-               "name":"트라웃",
-               "plateAppearance":"1",
-               "hit":"2",
-               "order":"3",
-               "history":[
-                  "1",
-                  "1",
-                  "3"
-               ]
-            },
-            {
-               "name":"이대호",
-               "plateAppearance":"1",
-               "hit":"2",
-               "order":"4",
-               "history":[
-                  "1",
-                  "2",
-                  "3"
-               ]
-            }
-         ]
+   "defense":"true",
+   "defenseTeam":{
+      "teamName":"삼성",
+      "totalScore":"0",
+      "where":"HOME",
+      "pitcher":{
+         "name":"최동원",
+         "count":"0"
       }
-   ],
+   },
+   "attackTeam":{
+      "teamName":"LG",
+      "totalScore":"0",
+      "where":"AWAY",
+      "batter":[
+         {
+            "name":"트라웃",
+            "plateAppearance":"1",
+            "hit":"2",
+            "order":"3",
+            "history":[
+               "1",
+               "1",
+               "3"
+            ]
+         },
+         {
+            "name":"이대호",
+            "plateAppearance":"1",
+            "hit":"2",
+            "order":"4",
+            "history":[
+               "1",
+               "2",
+               "3"
+            ]
+         }
+      ]
+   },
    "ballCount":{
-      "strike":2,
-      "ball":3,
-      "out":1
+      "strike":0,
+      "ball":0,
+      "out":0
    },
    "plates":{
       "baseFirst":"1",
@@ -280,14 +272,14 @@
    },
    "displays":[
       {
-         "teamName":"삼성",
+         "team1":"삼성",
          "where":"AWAY",
-         "totalScore":"13",
+         "totalScore":"0",
          "inningScore":[
-            "1",
-            "2",
-            "3",
-            "4",
+            "0",
+            "0",
+            "0",
+            "0",
             "5",
             "6",
             "7",
@@ -296,9 +288,9 @@
          ]
       },
       {
-         "teamName":"한화",
+         "team1":"한화",
          "where":"HOME",
-         "totalScore":"13",
+         "totalScore":"0",
          "inningScore":[
             "1",
             "2",
