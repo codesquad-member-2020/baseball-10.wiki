@@ -116,6 +116,7 @@
 ```
 {
    "status":"200",
+   "userWhere" : "HOME",
    "matchInfo":{
       "currentInning":0,
       "when":"top"
@@ -217,6 +218,7 @@
 ```
 {
    "status":"200",
+   "userWhere" : "HOME",
    "matchInfo":{
       "currentInning":0,
       "when":"top"
