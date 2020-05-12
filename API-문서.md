@@ -18,8 +18,9 @@
 |"3"|안타|
 |"4"|아웃|
 |display|전광판|
-|role, where|홈 or 어웨이|
+|role, where, location|홈 or 어웨이|
 |when|초(top) or 말(bottom)|
+|defense|현재 사용자의 팀이 수비인지 아닌지|
 
 </details>
 
@@ -119,6 +120,7 @@
       "currentInning":0,
       "when":"top"
    },
+   "defense":"true",
    "teams":[
       {
          "teamName":"삼성",
@@ -221,6 +223,7 @@
       "currentInning":2,
       "when":"top"
    },
+   "defense":"false",
    "teams":[
       {
          "teamName":"삼성",
