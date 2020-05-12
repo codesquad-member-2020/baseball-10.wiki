@@ -172,7 +172,7 @@
    "displays":[
       {
          "team1":"삼성",
-         "where":"AWAY",
+         "location":"AWAY",
          "totalScore":"0",
          "inningScore":[
             "0",
@@ -188,7 +188,7 @@
       },
       {
          "team1":"한화",
-         "where":"HOME",
+         "location":"HOME",
          "totalScore":"0",
          "inningScore":[
             "1",
