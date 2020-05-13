@@ -29,7 +29,11 @@
 <details markdown="1">
 <summary>팀선택 화면 요청</summary>
 
-- GET http://15.164.34.6/api/mock/teams
+- 요청 : 
+    - Mock : GET http://15.164.34.6/api/mock/teams
+    - Real : GET http://15.164.34.6/api/teams
+
+- 응답
 
 ```
 {
@@ -128,7 +132,9 @@
 
 ## 사용자 팀 선택 시
 
-- 요청 : GET http://15.164.34.6/api/mock/{matchId}/{teamId}
+- 요청 : 
+    - Mock : GET http://15.164.34.6/api/mock/{matchId}/{teamId}
+    - Real : GET http://15.164.34.6/api/{matchId}/{teamId}
     - ex) GET http://15.164.34.6/api/mock/1/1
 - 응답 : 
 
@@ -165,11 +171,13 @@
 </details>
 
 <details markdown="1">
-<summary>처음 게임 화면 요청 시 </summary>
+<summary>Pitch 로직이 없고 데이터만 가져오는 요청 시 </summary>
 
-## 처음 게임 화면 요청 시 
+## Pitch 로직이 없고 데이터만 가져오는 요청 시 
 
-- 요청 : GET http://15.164.34.6/api/mock/first 
+- 요청 : 
+    - Mock : GET http://15.164.34.6/api/mock/lastest
+    - Real : GET http://15.164.34.6/api/lastest
 - 응답 : 
 
 ```
@@ -180,6 +188,8 @@
         "currentInning": "1",
         "when": "TOP"
     },
+    "isRunning" : "true",
+    "isScore" : "true",
     "defense": "true",
     "defenseTeam": {
         "teamName": "삼성",
@@ -348,11 +358,13 @@
 </details>
 
 <details markdown="1">
-<summary>이후 게임 화면 요청 시 </summary>
+<summary>Pitch 요청 시 </summary>
 
-- 요청 : GET http://15.164.34.6/api/mock/{innning}/{when}
-    - ex) GET http://15.164.34.6/api/mock/2/TOP
-    - ex) GET http://15.164.34.6/api/mock/2/BOTTOM
+- 요청 : 
+    - Mock : GET http://15.164.34.6/api/mock/{innning}/{when}
+    - Real : GET http://15.164.34.6/api/{innning}/{when}
+        - ex) GET http://15.164.34.6/api/mock/2/TOP
+        - ex) GET http://15.164.34.6/api/mock/2/BOTTOM
 - 응답 : 
 
 ```
@@ -363,6 +375,8 @@
         "currentInning": "2",
         "when": "TOP"
     },
+    "isRunning" : "true",
+    "isScore" : "true",
     "defense": "true",
     "defenseTeam": {
         "teamName": "삼성",
@@ -533,7 +547,9 @@
 <details markdown="1">
 <summary>players 요청</summary>
 
-- 요청 : GET http://15.164.34.6/api/mock/players
+- 요청 : 
+    - Mock : GET http://15.164.34.6/api/mock/players
+    - Real : GET http://15.164.34.6/api/players
 - 응답 : 
 
 ```
