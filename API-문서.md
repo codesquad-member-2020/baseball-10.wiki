@@ -604,7 +604,13 @@ http://15.164.34.6/api/github/oauth/callback?code=fjkdafkjash2312
 - 클라이언트 개발자는 위 url의 code를 잡은 뒤 아래 URL로 요청.
 
 ```
-GET http://15.164.34.6/api/github/oauth?code=fjkdafkjash2312
+POST http://15.164.34.6/api/github/oauth
+```
+
+- 리퀘스트 바디 
+
+```
+{ "code" : "fjkdafkjash2312"}
 ```
 
 - 서버는 받은 code로 깃허브와 소통해서 유저의 email 정보를 가져온다.
