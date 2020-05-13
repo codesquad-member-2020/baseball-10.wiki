@@ -588,3 +588,25 @@
 ```
 
 </details>
+
+
+<details markdown="1">
+<summary>로그인 로직</summary>
+
+- 유저가 로그인 버튼 클릭
+- 깃허브 로그인 페이지로 이동 
+- 유저가 깃허브 로그인 성공 시 깃허브가 아래 URL로 redirect 시킴. 
+
+```
+http://15.164.34.6/api/github/oauth/callback?code=fjkdafkjash2312
+```
+
+- 클라이언트 개발자는 위 url의 code를 잡은 뒤 아래 URL로 요청.
+
+```
+GET http://15.164.34.6/api/github/oauth?code=fjkdafkjash2312
+```
+
+- 서버는 받은 code로 깃허브와 소통해서 유저의 email 정보를 가져온다.
+- 서버는 유저의 email 정보를 cookie에 담고 Header에 "location" : "http://15.164.34.6/"로 담아서 클라이언트에 전달. 
+</details>
