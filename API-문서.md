@@ -34,6 +34,7 @@
 ```
 {
     "status": "200",
+    "matchId" : 1,
     "data": [
         {
             "id": 1,
@@ -127,8 +128,8 @@
 
 ## 사용자 팀 선택 시
 
-- 요청 : GET http://15.164.34.6/api/mock/{teamId}
-    - ex) GET http://15.164.34.6/api/mock/1
+- 요청 : GET http://15.164.34.6/api/mock/{matchId}/{teamId}
+    - ex) GET http://15.164.34.6/api/mock/1/1
 - 응답 : 
 
 - Home
