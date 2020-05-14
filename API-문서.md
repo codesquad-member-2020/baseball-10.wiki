@@ -550,3 +550,25 @@
 ```
  
 </details>
+
+<details markdown="1">
+<summary>게임 시작 확인 요청</summary>
+
+- 요청 :
+    - GET ~/{matchId}/loading
+- 응답 : 
+
+```
+{
+   "start":"true",
+   "firstTeam":{
+      "name":"두산베어스",
+      "logoUrl":"www.naver.com"
+   },
+   "secondTeam":{
+      "name":"키움히어로즈",
+      "logoUrl":"www.naver.com"
+   }
+}
+```
+</details>
