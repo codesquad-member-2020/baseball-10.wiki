@@ -18,8 +18,8 @@
 |"3"|안타|
 |"4"|아웃|
 |display|전광판|
-|role, where, location|홈 or 어웨이|
-|when|초(top) or 말(bottom)|
+|role, where|홈 or 어웨이|
+|when, location|초(top) or 말(bottom)|
 |defense|팀이 수비인지 아닌지|
 
 </details>
