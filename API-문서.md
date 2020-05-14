@@ -46,7 +46,7 @@
             "logoUrl": "http://naver.com",
             "userEmail": null,
             "selected": null,
-            "location": null
+            "role": null
         },
         {
             "id": 1,
@@ -54,71 +54,16 @@
             "logoUrl": "http://naver.com",
             "userEmail": null,
             "selected": null,
-            "location": null
+            "role": null
         },
+        ...
         {
             "id": 1,
             "name": "삼성",
             "logoUrl": "http://naver.com",
             "userEmail": null,
             "selected": null,
-            "location": null
-        },
-        {
-            "id": 1,
-            "name": "삼성",
-            "logoUrl": "http://naver.com",
-            "userEmail": null,
-            "selected": null,
-            "location": null
-        },
-        {
-            "id": 1,
-            "name": "삼성",
-            "logoUrl": "http://naver.com",
-            "userEmail": null,
-            "selected": null,
-            "location": null
-        },
-        {
-            "id": 1,
-            "name": "삼성",
-            "logoUrl": "http://naver.com",
-            "userEmail": null,
-            "selected": null,
-            "location": null
-        },
-        {
-            "id": 1,
-            "name": "삼성",
-            "logoUrl": "http://naver.com",
-            "userEmail": null,
-            "selected": null,
-            "location": null
-        },
-        {
-            "id": 1,
-            "name": "삼성",
-            "logoUrl": "http://naver.com",
-            "userEmail": null,
-            "selected": null,
-            "location": null
-        },
-        {
-            "id": 1,
-            "name": "삼성",
-            "logoUrl": "http://naver.com",
-            "userEmail": null,
-            "selected": null,
-            "location": null
-        },
-        {
-            "id": 1,
-            "name": "삼성",
-            "logoUrl": "http://naver.com",
-            "userEmail": null,
-            "selected": null,
-            "location": null
+            "role": null
         }
     ]
 }
@@ -148,7 +93,7 @@
         "logoUrl": "www.naver.com",
         "userEmail": "guswns1659@gmail.com",
         "selected": "true",
-        "location": "HOME"
+        "role": "HOME"
     }
 }
 ```
@@ -163,7 +108,7 @@
         "logoUrl": "www.nate.com",
         "userEmail": "guswns1659@gmail.com",
         "selected": "true",
-        "location": "AWAY"
+        "role": "AWAY"
     }
 }
 ```
@@ -194,7 +139,7 @@
     "defenseTeam": {
         "teamName": "삼성",
         "totalScore": "0",
-        "location": "HOME",
+        "role": "HOME",
         "pitcher": {
             "name": "최동원",
             "count": "0"
@@ -204,7 +149,7 @@
     "attackTeam": {
         "teamName": "LG",
         "totalScore": "0",
-        "location": "AWAY",
+        "role": "AWAY",
         "pitcher": null,
         "batter": [
             {
@@ -321,7 +266,7 @@
     "display": [
         {
             "teamName": "삼성",
-            "location": "AWAY",
+            "role": "AWAY",
             "totalScore": "0",
             "inningScore": [
                 "0",
@@ -337,7 +282,7 @@
         },
         {
             "teamName": "한화",
-            "location": "HOME",
+            "role": "HOME",
             "totalScore": "0",
             "inningScore": [
                 "0",
@@ -381,7 +326,7 @@
     "defenseTeam": {
         "teamName": "삼성",
         "totalScore": "5",
-        "location": "HOME",
+        "role": "HOME",
         "pitcher": {
             "name": "최동원",
             "count": "45"
@@ -391,7 +336,7 @@
     "attackTeam": {
         "teamName": "LG",
         "totalScore": "5",
-        "location": "AWAY",
+        "role": "AWAY",
         "pitcher": null,
         "batter": [
             {
@@ -508,7 +453,7 @@
     "display": [
         {
             "teamName": "삼성",
-            "location": "AWAY",
+            "role": "AWAY",
             "totalScore": "5",
             "inningScore": [
                 "1",
@@ -524,7 +469,7 @@
         },
         {
             "teamName": "한화",
-            "location": "HOME",
+            "role": "HOME",
             "totalScore": "5",
             "inningScore": [
                 "2",
