@@ -27,7 +27,7 @@
 ## 변경된 api
 
 <details markdown="1">
-<summary>팀선택 화면 요청</summary>
+<summary>팀 선택 화면 요청</summary>
 
 - 요청 : 
     - Mock : GET http://15.164.34.6/api/mock/teams
@@ -38,29 +38,84 @@
 ```
 {
     "status": "200",
-    "matchId" : 1,
+    "matchId": 1,
     "data": [
         {
             "id": 1,
-            "name": "삼성",
-            "logoUrl": "http://naver.com",
+            "name": "두산베어스",
+            "logoUrl": "https://i.ibb.co/F7fd0RQ/bears.png",
             "userEmail": null,
             "selected": null,
             "role": null
         },
         {
-            "id": 1,
-            "name": "삼성",
-            "logoUrl": "http://naver.com",
+            "id": 2,
+            "name": "키움히어로즈",
+            "logoUrl": "https://i.ibb.co/4dyWvQq/kiwoom.png",
             "userEmail": null,
             "selected": null,
             "role": null
         },
-        ...
         {
-            "id": 1,
-            "name": "삼성",
-            "logoUrl": "http://naver.com",
+            "id": 3,
+            "name": "SK와이번즈",
+            "logoUrl": "https://i.ibb.co/344YxmC/wyvenrs.png",
+            "userEmail": null,
+            "selected": null,
+            "role": null
+        },
+        {
+            "id": 4,
+            "name": "LG트윈스",
+            "logoUrl": "https://i.ibb.co/zSY3jwm/twins.png",
+            "userEmail": null,
+            "selected": null,
+            "role": null
+        },
+        {
+            "id": 5,
+            "name": "NC다이노스",
+            "logoUrl": "https://i.ibb.co/cvYqtKz/dinos.png",
+            "userEmail": null,
+            "selected": null,
+            "role": null
+        },
+        {
+            "id": 6,
+            "name": "KT위즈",
+            "logoUrl": "https://i.ibb.co/7tb918h/wiz.png",
+            "userEmail": null,
+            "selected": null,
+            "role": null
+        },
+        {
+            "id": 7,
+            "name": "KIA타이거즈",
+            "logoUrl": "https://i.ibb.co/jf3K5fh/tigers.png",
+            "userEmail": null,
+            "selected": null,
+            "role": null
+        },
+        {
+            "id": 8,
+            "name": "삼성라이온즈",
+            "logoUrl": "https://i.ibb.co/fCXS31Z/lions.png",
+            "userEmail": null,
+            "selected": null,
+            "role": null
+        },
+        {
+            "id": 9,
+            "name": "한화이글스",
+            "logoUrl": "https://i.ibb.co/2kf9GF1/eagles.png",
+            "userEmail": null,
+            "selected": null,
+            "role": null
+        },
+        {
+            "id": 10,
+            "name": "롯데자이언츠",
+            "logoUrl": "https://i.ibb.co/yRrsp5g/giants.png",
             "userEmail": null,
             "selected": null,
             "role": null
@@ -89,8 +144,8 @@
     "status": "200",
     "team": {
         "id": 1,
-        "name": "삼성",
-        "logoUrl": "www.naver.com",
+        "name": "두산베어스",
+        "logoUrl": "https://i.ibb.co/F7fd0RQ/bears.png",
         "userEmail": "guswns1659@gmail.com",
         "selected": "true",
         "role": "HOME"
@@ -104,9 +159,9 @@
     "status": "200",
     "team": {
         "id": 1,
-        "name": "한화",
-        "logoUrl": "www.nate.com",
-        "userEmail": "guswns1659@gmail.com",
+        "name": "두산베어스",
+        "logoUrl": "https://i.ibb.co/F7fd0RQ/bears.png",
+        "userEmail": "zmdk1127@naver.com",
         "selected": "true",
         "role": "AWAY"
     }
@@ -122,134 +177,56 @@
 
 - 요청 : 
     - Mock : GET http://15.164.34.6/api/mock/lastest
-    - Real : GET http://15.164.34.6/api/lastest
+    - Real : GET http://15.164.34.6/api/{matchId}/lastest
 - 응답 : 
 
 ```
 {
     "status": "200",
-    "userWhere": "HOME",
+    "userWhere": "AWAY",
     "matchInfo": {
         "currentInning": "1",
         "when": "TOP"
     },
-    "isRunning" : "true",
-    "isScore" : "true",
-    "defense": "true",
+    "isRunning": "false",
+    "isScore": "false",
+    "defense": "false",
     "defenseTeam": {
-        "teamName": "삼성",
+        "teamName": "두산베어스",
         "totalScore": "0",
         "role": "HOME",
         "pitcher": {
-            "name": "최동원",
+            "name": "두재호",
             "count": "0"
         },
         "batter": null
     },
     "attackTeam": {
-        "teamName": "LG",
+        "teamName": "키움히어로즈",
         "totalScore": "0",
         "role": "AWAY",
         "pitcher": null,
         "batter": [
             {
-                "name": "트라웃",
+                "name": "키르난데스",
                 "plateAppearance": "0",
                 "hit": "0",
                 "order": "1",
-                "history": [
-                    "0",
-                    "0",
-                    "0"
-                ]
+                "history": []
             },
             {
-                "name": "트라웃",
-                "plateAppearance": "0",
-                "hit": "0",
-                "order": "2",
-                "history": [
-                    "0",
-                    "0",
-                    "0"
-                ]
-            },
-            {
-                "name": "트라웃",
-                "plateAppearance": "0",
-                "hit": "0",
-                "order": "3",
-                "history": [
-                    "0",
-                    "0",
-                    "0"
-                ]
-            },
-            {
-                "name": "트라웃",
-                "plateAppearance": "0",
-                "hit": "0",
-                "order": "4",
-                "history": [
-                    "0",
-                    "0",
-                    "0"
-                ]
-            },
-            {
-                "name": "트라웃",
-                "plateAppearance": "0",
-                "hit": "0",
-                "order": "5",
-                "history": [
-                    "0",
-                    "0",
-                    "0"
-                ]
-            },
-            {
-                "name": "트라웃",
-                "plateAppearance": "0",
-                "hit": "0",
-                "order": "6",
-                "history": [
-                    "0",
-                    "0",
-                    "0"
-                ]
-            },
-            {
-                "name": "트라웃",
-                "plateAppearance": "0",
-                "hit": "0",
-                "order": "7",
-                "history": [
-                    "0",
-                    "0",
-                    "0"
-                ]
-            },
-            {
-                "name": "트라웃",
-                "plateAppearance": "0",
-                "hit": "0",
-                "order": "8",
-                "history": [
-                    "0",
-                    "0",
-                    "0"
-                ]
-            },
-            {
-                "name": "트라웃",
+                "name": "키재호",
                 "plateAppearance": "0",
                 "hit": "0",
                 "order": "9",
-                "history": [
-                    "0",
-                    "0",
-                    "0"
-                ]
+                "history": []
+            },
+            {
+                "name": "키주환",
+                "plateAppearance": "0",
+                "hit": "0",
+                "order": "8",
+                "history": []
             }
         ]
     },
@@ -259,16 +236,19 @@
         "out": "0"
     },
     "plates": {
-        "baseFirst": "1",
-        "baseSecond": "2",
-        "baseThird": "3"
+        "baseFirst": "0",
+        "baseSecond": "0",
+        "baseThird": "0"
     },
     "display": [
         {
-            "teamName": "삼성",
+            "teamName": "키움히어로즈",
             "role": "AWAY",
             "totalScore": "0",
             "inningScore": [
+                "0",
+                "0",
+                "0",
                 "0",
                 "0",
                 "0",
@@ -281,10 +261,13 @@
             ]
         },
         {
-            "teamName": "한화",
+            "teamName": "두산베어스",
             "role": "HOME",
             "totalScore": "0",
             "inningScore": [
+                "0",
+                "0",
+                "0",
                 "0",
                 "0",
                 "0",
@@ -307,9 +290,9 @@
 
 - 요청 : 
     - Mock : GET http://15.164.34.6/api/mock/{innning}/{when}
-    - Real : GET http://15.164.34.6/api/{innning}/{when}
+    - Real : GET http://15.164.34.6/api/{matchId}/{innning}/{when}
         - ex) GET http://15.164.34.6/api/mock/2/TOP
-        - ex) GET http://15.164.34.6/api/mock/2/BOTTOM
+        - ex) GET http://15.164.34.6/api/1/2/BOTTOM
 - 응답 : 
 
 ```
@@ -494,7 +477,7 @@
 
 - 요청 : 
     - Mock : GET http://15.164.34.6/api/mock/players
-    - Real : GET http://15.164.34.6/api/players
+    - Real : GET http://15.164.34.6/api/{matchId}/players
 - 응답 : 
 
 ```
