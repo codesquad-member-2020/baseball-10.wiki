@@ -11,11 +11,9 @@
 
 ### 기본적인 사용법과 프로젝트에 적용사항
 
-아래의 로직과 같이 createContext로 Component를 생성한 후 Provider를 사용하면 children Component들은 모두 useContext로 전달 받은 value를
+아래의 로직과 같이 createContext로 Component를 생성한 후 Provider를 사용하면 children Component들은 모두 useContext로 전달 받은 value를 손쉽게 사용 가능하다.
 
-손쉽게 사용 가능하다.
-
-하지만 상태값과 상태를 변환시키는 함수는 useState를 사용해야 하는데 , 프로젝트에서는 useReducer로 그 부분을 대체할 예정이다.
+정말 해당 Component만 사용하는 상태라면 useState를 사용하고 그 외에 여러곳에서 쓰일 여지가 있는 상태는 Context에 전달해서 관리해 보자 !
 
 ```jsx
 import { cerateContext, useState } from "react";
